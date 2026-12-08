@@ -1,0 +1,10 @@
+>motif1
+ACGTACGT
+>motif2
+ACGTTCGT
+>motif3
+ACGTACGA
+>motif4
+TCGTACGT
+>motif5
+ACGTACGT
